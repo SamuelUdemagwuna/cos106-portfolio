@@ -78,28 +78,7 @@ python3 -m http.server 8000
 
 then visit `http://localhost:8000`.
 
-## Hosting it (GitHub Pages)
 
-The brief asks for a hosted link plus a link to the GitHub repository. GitHub
-Pages is the fastest free option:
-
-1. Create a new GitHub repository (e.g. `cos106-portfolio`).
-2. Push this folder's contents to the repository:
-   ```
-   git init
-   git add .
-   git commit -m "COS 106 term project"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/cos106-portfolio.git
-   git push -u origin main
-   ```
-3. On GitHub, go to **Settings → Pages**.
-4. Under "Build and deployment", set **Source** to "Deploy from a branch",
-   branch `main`, folder `/ (root)`, then **Save**.
-5. After a minute or two, your site will be live at:
-   `https://<your-username>.github.io/cos106-portfolio/`
-6. Submit both that link and the repository link
-   (`https://github.com/<your-username>/cos106-portfolio`).
 
 ## Browser support note
 
