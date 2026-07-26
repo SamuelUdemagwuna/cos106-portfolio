@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Udemagwuna Samuel</title>
+  <meta name="description" content="A selection of web development projects by Udemagwuna Samuel.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-prompt">Samuel<span class="at">@</span>miva</span><span class="cursor" aria-hidden="true"></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">// home</a></li>
+          <li><a href="about.html" class="nav-link">// about</a></li>
+          <li><a href="projects.html" class="nav-link active" aria-current="page">// projects</a></li>
+          <li><a href="planner.html" class="nav-link">// planner</a></li>
+          <li><a href="contact.html" class="nav-link">// contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">// projects</p>
+        <h1>Things I've built</h1>
+        <p class="lede">A few projects from my coursework and self-study, including this site.
+          Filter by category, or open any card to see the live demo and source.</p>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="tools">Tools</button>
+          <button type="button" class="filter-btn" data-filter="web">Web apps</button>
+          <button type="button" class="filter-btn" data-filter="meta">This site</button>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card" data-category="tools">
+            <div class="browser-chrome">
+              <span class="terminal-dot r"></span><span class="terminal-dot y"></span><span class="terminal-dot g"></span>
+              <span class="browser-url">edutrack.samuel-ude.dev</span>
+            </div>
+            <div class="project-thumb">
+              <img src="images/project-planner.svg" alt="Screenshot mockup of the EduTrack task planner interface">
+            </div>
+            <div class="project-body">
+              <h3>EduTrack — Academic Planner Widget</h3>
+              <p>A standalone to-do list built for students, with priority tags and due dates.
+                The same interaction pattern powers the Planner page on this site.</p>
+              <div class="tag-row">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="planner.html">Live demo &rarr;</a>
+                <a href="https://github.com/" target="_blank" rel="noopener">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="browser-chrome">
+              <span class="terminal-dot r"></span><span class="terminal-dot y"></span><span class="terminal-dot g"></span>
+              <span class="browser-url">campus-weather.samuel-ude.dev</span>
+            </div>
+            <div class="project-thumb">
+              <img src="images/project-weather.svg" alt="Screenshot mockup of the Campus Weather Dashboard">
+            </div>
+            <div class="project-body">
+              <h3>Campus Weather Dashboard</h3>
+              <p>A small dashboard that pulls live weather data for Lagos and displays it with
+                a simple bar chart of the week's temperatures. Built to practise working with APIs.</p>
+              <div class="tag-row">
+                <span class="tag">JavaScript</span><span class="tag">Fetch API</span><span class="tag">CSS Grid</span>
+              </div>
+              <div class="project-links">
+                <a href="#" onclick="return false;" aria-disabled="true" title="Simulated link for this template">Live demo &rarr;</a>
+                <a href="https://github.com/" target="_blank" rel="noopener">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="meta">
+            <div class="browser-chrome">
+              <span class="terminal-dot r"></span><span class="terminal-dot y"></span><span class="terminal-dot g"></span>
+              <span class="browser-url">samuel-ude.dev</span>
+            </div>
+            <div class="project-thumb">
+              <img src="images/project-portfolio.svg" alt="Screenshot mockup of this portfolio website">
+            </div>
+            <div class="project-body">
+              <h3>This portfolio &amp; planner site</h3>
+              <p>The very site you're looking at — my COS 106 term project. A five-page responsive
+                site combining a portfolio with a working task manager and validated contact form.</p>
+              <div class="tag-row">
+                <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Responsive</span>
+              </div>
+              <div class="project-links">
+                <a href="index.html">Live demo &rarr;</a>
+                <a href="https://github.com/" target="_blank" rel="noopener">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-prompt">Samuel<span class="at">@</span>miva</span>
+        <p>Data Science student &amp; front-end developer in training, Miva Open University.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:s.udemagwuna2289@miva.edu.ng">Email</a></li>
+      </ul>
+      <p class="copyright">&copy; <span id="year"></span> Udemagwuna Samuel. Built for COS 106 — Introduction to Web Technologies.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

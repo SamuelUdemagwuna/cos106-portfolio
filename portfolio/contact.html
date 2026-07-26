@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Samuel Udemagwuna</title>
+  <meta name="description" content="Get in touch with Samuel Udemagwuna.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-prompt">Samuel<span class="at">@</span>miva</span><span class="cursor" aria-hidden="true"></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">// home</a></li>
+          <li><a href="about.html" class="nav-link">// about</a></li>
+          <li><a href="projects.html" class="nav-link">// projects</a></li>
+          <li><a href="planner.html" class="nav-link">// planner</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">// contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">// contact</p>
+        <h1>Let's talk</h1>
+        <p class="lede">Have a project, an opportunity, or just want to say hello? Send a message
+          below — every field is checked before it's marked ready to send.</p>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container contact-layout">
+
+        <div>
+          <h2>Reach me directly</h2>
+          <ul class="contact-info-list">
+            <li>
+              <div>
+                <strong>Email</strong>
+                s.udemagwuna2289@miva.edu.ng
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Location</strong>
+                Lagos, Nigeria
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Availability</strong>
+                Open to internships and freelance front-end work
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Elsewhere</strong>
+                <a href="https://github.com/SamuelUdemagwuna" target="_blank" rel="noopener">GitHub</a> &middot;
+                <a href="https://linkedin.com/in/samueludemagwuna" target="_blank" rel="noopener">LinkedIn</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card-panel">
+          <div class="success-banner" id="successBanner" role="status"></div>
+
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="cName">Name</label>
+              <input type="text" id="cName" name="name" placeholder="Your full name">
+              <p class="error-msg"></p>
+            </div>
+            <div class="field">
+              <label for="cEmail">Email address</label>
+              <input type="email" id="cEmail" name="email" placeholder="you@example.com">
+              <p class="error-msg"></p>
+            </div>
+            <div class="field">
+              <label for="cPhone">Phone number</label>
+              <input type="tel" id="cPhone" name="phone" placeholder="Digits only, e.g. 08012345678">
+              <p class="error-msg"></p>
+            </div>
+            <div class="field">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" name="message" placeholder="What would you like to say?"></textarea>
+              <p class="error-msg"></p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send message</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-prompt">Samuel<span class="at">@</span>miva</span>
+        <p>Data Science student &amp; front-end developer in training, Miva Open University.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/SamuelUdemagwuna" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/samueludemagwuna" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:s.udemagwuna2289@miva.edu.ng">Email</a></li>
+      </ul>
+      <p class="copyright">&copy; <span id="year"></span> Udemagwuna Samuel. Built for COS 106 — Introduction to Web Technologies.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

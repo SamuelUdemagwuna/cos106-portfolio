@@ -1,0 +1,24 @@
+<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a task planner interface">
+  <rect width="480" height="300" fill="#f5f4ef"/>
+  <rect x="30" y="34" width="420" height="232" rx="10" fill="#ffffff" stroke="#dcd7c9"/>
+  <rect x="30" y="34" width="420" height="36" rx="10" fill="#1e3a5f"/>
+  <rect x="30" y="34" width="420" height="36" fill="#1e3a5f"/>
+  <circle cx="52" cy="52" r="5" fill="#ec6a5e"/>
+  <circle cx="68" cy="52" r="5" fill="#f4bf4f"/>
+  <circle cx="84" cy="52" r="5" fill="#61c554"/>
+  <rect x="56" y="92" width="388" height="40" rx="8" fill="#e4f6ec"/>
+  <rect x="56" y="92" width="6" height="40" fill="#2fbf83"/>
+  <rect x="76" y="104" width="180" height="8" rx="4" fill="#1e3a5f"/>
+  <rect x="76" y="118" width="90" height="6" rx="3" fill="#9aa2ad"/>
+  <circle cx="420" cy="112" r="10" fill="#2fbf83"/>
+  <rect x="56" y="144" width="388" height="40" rx="8" fill="#fdf1de"/>
+  <rect x="56" y="144" width="6" height="40" fill="#e8a33d"/>
+  <rect x="76" y="156" width="220" height="8" rx="4" fill="#1e3a5f"/>
+  <rect x="76" y="170" width="110" height="6" rx="3" fill="#9aa2ad"/>
+  <circle cx="420" cy="164" r="10" fill="#ffffff" stroke="#e8a33d" stroke-width="2"/>
+  <rect x="56" y="196" width="388" height="40" rx="8" fill="#f3f2ec"/>
+  <rect x="56" y="196" width="6" height="40" fill="#9aa2ad"/>
+  <rect x="76" y="208" width="150" height="8" rx="4" fill="#1e3a5f"/>
+  <rect x="76" y="222" width="70" height="6" rx="3" fill="#9aa2ad"/>
+  <circle cx="420" cy="216" r="10" fill="#ffffff" stroke="#9aa2ad" stroke-width="2"/>
+</svg>

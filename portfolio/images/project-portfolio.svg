@@ -1,0 +1,16 @@
+<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of this portfolio website">
+  <rect width="480" height="300" fill="#f5f4ef"/>
+  <rect x="30" y="34" width="420" height="232" rx="10" fill="#142943" stroke="#dcd7c9"/>
+  <rect x="30" y="34" width="420" height="36" rx="10" fill="#0f2036"/>
+  <rect x="30" y="34" width="420" height="36" fill="#0f2036"/>
+  <circle cx="52" cy="52" r="5" fill="#ec6a5e"/>
+  <circle cx="68" cy="52" r="5" fill="#f4bf4f"/>
+  <circle cx="84" cy="52" r="5" fill="#61c554"/>
+  <rect x="130" y="44" width="220" height="16" rx="8" fill="#1e3a5f"/>
+
+  <text x="56" y="112" font-family="IBM Plex Mono, monospace" font-size="16" fill="#2fbf83">$ whoami</text>
+  <text x="56" y="140" font-family="IBM Plex Mono, monospace" font-size="14" fill="#d7f7e6">Udemagwuna &#8212; CS student</text>
+  <text x="56" y="168" font-family="IBM Plex Mono, monospace" font-size="16" fill="#2fbf83">$ ls pages/</text>
+  <text x="56" y="196" font-family="IBM Plex Mono, monospace" font-size="14" fill="#d7f7e6">home about projects planner contact</text>
+  <text x="56" y="224" font-family="IBM Plex Mono, monospace" font-size="16" fill="#2fbf83">$ _</text>
+</svg>

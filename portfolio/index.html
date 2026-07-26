@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Udemagwuna Samuel — Student Portfolio</title>
+  <meta name="description" content="Academic portfolio and student management site for Udemagwuna Samuel, Computer Science student at Miva Open University.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-prompt">Samuel<span class="at">@</span>miva</span><span class="cursor" aria-hidden="true"></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link active" aria-current="page">// home</a></li>
+          <li><a href="about.html" class="nav-link">// about</a></li>
+          <li><a href="projects.html" class="nav-link">// projects</a></li>
+          <li><a href="planner.html" class="nav-link">// planner</a></li>
+          <li><a href="contact.html" class="nav-link">// contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HOMEPAGE ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <img src="images/Profile pics.jpg" alt="profile portrait of Udemagwuna Samuel" class="hero-photo" width="128" height="128">
+          <p class="eyebrow">Welcome</p>
+          <h1>Hi, I'm <span>Udemagwuna Samuel.</span><br>I build things for the web.</h1>
+          <p class="lede">
+            I'm a Data Science student at Miva Open University, and this site is both my
+            personal portfolio and a small academic management tool — built from scratch with
+            HTML, CSS, and JavaScript for my COS 106 term project.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">View my projects</a>
+            <a href="planner.html" class="btn btn-ghost">Open the planner</a>
+          </div>
+        </div>
+
+        <div class="terminal" id="heroTerminal" aria-hidden="true">
+          <div class="terminal-bar">
+            <span class="terminal-dot r"></span>
+            <span class="terminal-dot y"></span>
+            <span class="terminal-dot g"></span>
+            <span class="terminal-title"><a href="https://sis.miva.university/profile" target="_blank">samuel@miva</a> — bash</span>
+          </div>
+          <!-- terminal-body is filled in dynamically by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BRIEF BIOGRAPHY ============ -->
+    <section class="bio reveal">
+      <div class="container">
+        <p class="eyebrow">// about me, briefly</p>
+        <h2>A little about my story</h2>
+        <p class="lede mt-1">
+          I grew up taking apart old radios and asking too many questions about how things worked,
+          which eventually turned into a fascination with how <em>websites</em> work. I'm Computer Science graduate and currently
+          in my first year of a Data Science degree, Data excites me hence why I choose DS for my secod degree as it spans all aspect of future technologies. Outside of coursework, I like turning small everyday problems — like
+          keeping track of assignments — into little tools I can actually use, which is exactly what
+          the Academic Planner on this site started as.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ HIGHLIGHTS ============ -->
+    <section class="highlights reveal">
+      <div class="container">
+        <div class="highlight-grid">
+
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>
+              </svg>
+            </div>
+            <h3>About me</h3>
+            <p>Educational background, career goals, technical skills, and the things I enjoy outside of code.</p>
+            <a href="about.html">Read more &rarr;</a>
+          </article>
+
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/>
+              </svg>
+            </div>
+            <h3>Projects</h3>
+            <p>A handful of things I've built while learning HTML, CSS, and JavaScript — including this site.</p>
+            <a href="projects.html">See my work &rarr;</a>
+          </article>
+
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+              </svg>
+            </div>
+            <h3>Academic planner</h3>
+            <p>A small interactive tool I use to add, complete, and clear out my coursework tasks.</p>
+            <a href="planner.html">Open planner &rarr;</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-prompt"><a href="https://sis.miva.university/profile" target="_blank"></a>Samuel<span class="at">@</span>miva</span>
+        <p>Data Science student &amp; front-end developer in training, Miva Open University.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="https://github.com/SamuelUdemagwuna" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/samueludemagwuna" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:s.udemagwuna2289@miva.edu.ng">Email</a></li>
+      </ul>
+      <p class="copyright">&copy; <span id="year"></span> Udemagwuna Samuel. Built for COS 106 — Introduction to Web Technologies.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
